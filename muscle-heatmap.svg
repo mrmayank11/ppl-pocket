@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;" font-weight="400" fill="currentColor" viewBox="0 0 340 292" width="100%" color="#89938d" id="muscle-heatmap" role="img" aria-label="Front and back muscle coverage diagram">
+  <g transform="translate(27,4)" stroke="#89938d" stroke-width=".8" stroke-linejoin="round" id="front-view">
+    <ellipse cx="65" cy="22" rx="16" ry="20" fill="#aeb7b2" />
+    <path d="M54 39 L76 39 L80 48 L50 48 Z" fill="#aeb7b2" />
+    <path d="M50 46 Q31 44 24 62 L38 83 L50 70 Z M80 46 Q99 44 106 62 L92 83 L80 70 Z" fill="#737e79" data-muscle="side_delts" class="muscle" id="front-side-delts-2" />
+    <path d="M24 64 L13 112 Q19 121 30 119 L39 83 Z M106 64 L117 112 Q111 121 100 119 L91 83 Z" fill="#737e79" data-muscle="biceps" class="muscle" id="front-biceps-3" />
+    <path d="M13 112 L4 151 Q8 160 18 157 L30 119 Z M117 112 L126 151 Q122 160 112 157 L100 119 Z" fill="#737e79" data-muscle="forearms" class="muscle" id="front-forearms-4" />
+    <path d="M49 47 Q58 43 64 51 L64 79 Q48 83 38 69 Z M81 47 Q72 43 66 51 L66 79 Q82 83 92 69 Z" fill="#737e79" data-muscle="chest" class="muscle" id="front-chest-5" />
+    <rect x="51" y="82" width="13" height="13" rx="3" fill="#737e79" data-muscle="abs" class="muscle" id="front-abs-6" />
+    <rect x="66" y="82" width="13" height="13" rx="3" fill="#737e79" data-muscle="abs" class="muscle" id="front-abs-7" />
+    <rect x="51" y="96" width="13" height="13" rx="3" fill="#737e79" data-muscle="abs" class="muscle" id="front-abs-8" />
+    <rect x="66" y="96" width="13" height="13" rx="3" fill="#737e79" data-muscle="abs" class="muscle" id="front-abs-9" />
+    <rect x="51" y="110" width="13" height="13" rx="3" fill="#737e79" data-muscle="abs" class="muscle" id="front-abs-10" />
+    <rect x="66" y="110" width="13" height="13" rx="3" fill="#737e79" data-muscle="abs" class="muscle" id="front-abs-11" />
+    <path d="M39 75 L50 81 L50 124 L65 143 L42 135 Q36 104 39 75Z M91 75 L80 81 L80 124 L65 143 L88 135 Q94 104 91 75Z" fill="#737e79" data-muscle="abs" class="muscle" id="front-obliques-12" />
+    <path d="M43 131 L65 141 L64 158 L36 171 L34 150 Z M87 131 L65 141 L66 158 L94 171 L96 150 Z" fill="#aeb7b2" />
+    <path d="M36 163 Q48 155 63 161 L58 207 Q50 216 39 207 L32 180Z M94 163 Q82 155 67 161 L72 207 Q80 216 91 207 L98 180Z" fill="#737e79" data-muscle="quads" class="muscle" id="front-quads-14" />
+    <path d="M39 209 L58 209 L55 246 L49 258 L35 258 L38 234Z M91 209 L72 209 L75 246 L81 258 L95 258 L92 234Z" fill="#737e79" data-muscle="calves" class="muscle" id="front-calves-15" />
+    <path d="M35 256 L49 256 L54 265 L29 265Z M95 256 L81 256 L76 265 L101 265Z" fill="#aeb7b2" />
+  </g>
+  <text x="92" y="288" text-anchor="middle" font-size="11" fill="currentColor">Front</text>
+  <g transform="translate(183,4)" stroke="#89938d" stroke-width=".8" stroke-linejoin="round" id="back-view">
+    <ellipse cx="65" cy="22" rx="16" ry="20" fill="#aeb7b2" />
+    <path d="M54 39 L76 39 L80 48 L50 48 Z" fill="#aeb7b2" />
+    <path d="M50 46 Q31 44 24 62 L38 83 L50 70 Z M80 46 Q99 44 106 62 L92 83 L80 70 Z" fill="#737e79" data-muscle="rear_delts" class="muscle" id="back-rear-delts-2" />
+    <path d="M24 64 L13 112 Q19 121 30 119 L39 83 Z M106 64 L117 112 Q111 121 100 119 L91 83 Z" fill="#737e79" data-muscle="triceps" class="muscle" id="back-triceps-3" />
+    <path d="M13 112 L4 151 Q8 160 18 157 L30 119 Z M117 112 L126 151 Q122 160 112 157 L100 119 Z" fill="#737e79" data-muscle="forearms" class="muscle" id="back-forearms-4" />
+    <path d="M50 46 L65 56 L80 46 L84 62 L65 98 L46 62 Z" fill="#737e79" data-muscle="traps" class="muscle" id="back-traps-5" />
+    <path d="M40 62 L46 65 L62 99 L62 129 L43 121 Z M90 62 L84 65 L68 99 L68 129 L87 121 Z" fill="#737e79" data-muscle="lats" class="muscle" id="back-lats-6" />
+    <path d="M62 99 L68 99 L78 136 L52 136 Z" fill="#737e79" data-muscle="upper_back" class="muscle" id="back-lower-back-7" />
+    <path d="M43 131 L65 141 L64 158 L36 171 L34 150 Z M87 131 L65 141 L66 158 L94 171 L96 150 Z" fill="#737e79" data-muscle="glutes" class="muscle" id="back-glutes-8" />
+    <path d="M36 163 Q48 155 63 161 L58 207 Q50 216 39 207 L32 180Z M94 163 Q82 155 67 161 L72 207 Q80 216 91 207 L98 180Z" fill="#737e79" data-muscle="hamstrings" class="muscle" id="back-hamstrings-9" />
+    <path d="M39 209 L58 209 L55 246 L49 258 L35 258 L38 234Z M91 209 L72 209 L75 246 L81 258 L95 258 L92 234Z" fill="#737e79" data-muscle="calves" class="muscle" id="back-calves-10" />
+    <path d="M35 256 L49 256 L54 265 L29 265Z M95 256 L81 256 L76 265 L101 265Z" fill="#aeb7b2" />
+  </g>
+  <text x="248" y="288" text-anchor="middle" font-size="11" fill="currentColor">Back</text>
+</svg>
