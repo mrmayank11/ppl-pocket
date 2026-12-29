@@ -39,10 +39,10 @@
 
   function statusColors() {
     return {
-      completed: { bg: '#243528', border: '#3d9a56', label: 'Completed' },
-      partial: { bg: '#2e2a20', border: '#c9a227', label: 'Partial' },
-      empty: { bg: '#1f2a24', border: '#34443a', label: 'No workout' },
-      future: { bg: '#171e19', border: '#2a332e', label: 'Future' },
+      completed: { bg: '#427d56', label: 'Completed' },
+      partial: { bg: '#b8860b', label: 'Partial' },
+      empty: { bg: '#2c3531', label: 'No workout' },
+      future: { bg: '#2c3531', label: 'Future' },
     };
   }
 
